@@ -1,0 +1,24 @@
+Cybersecurity Attack-Path Optimization Result
+============================================
+
+Selected optimization model:
+Shortest Path Problem
+
+Source node:
+External Internet
+
+Target node:
+Student Database
+
+Shortest attack path:
+External Internet -> Employee Laptop -> Internal Network -> Admin Portal -> Student Database
+
+Total attack effort score:
+11.0
+
+Managerial interpretation:
+The result shows the lowest-effort route that an attacker could use to reach
+the Student Database from the external environment. This path should be treated
+as a priority risk route. University IT managers should strengthen the systems
+located on this path by improving endpoint protection, access control,
+multi-factor authentication, network segmentation, and monitoring.

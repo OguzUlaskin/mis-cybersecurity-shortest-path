@@ -1,0 +1,13 @@
+source,target,attack_effort
+External Internet,Public Website,2
+Public Website,Web Server,3
+Web Server,API Server,2
+API Server,Authentication Server,4
+Authentication Server,Student Database,6
+External Internet,Employee Laptop,4
+Employee Laptop,Internal Network,2
+Internal Network,Admin Portal,3
+Admin Portal,Student Database,2
+Web Server,Internal Network,5
+API Server,Admin Portal,4
+Public Website,API Server,6
